@@ -1,0 +1,18 @@
+{
+  "name": "nuxt-onepager",
+  "private": true,
+  "packageManager": "bun@1.3.14",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "copy-avatars": "node scripts/copy-avatars.mjs",
+    "copy-images": "node scripts/copy-images.mjs",
+    "postinstall": "node scripts/copy-images.mjs"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "nuxt": "^3.14.1592"
+  }
+}
